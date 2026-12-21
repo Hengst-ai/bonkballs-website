@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bonkballs: pick a ball, aim, bonk</title>
+<meta name="description" content="Bonkballs is a free browser game. Pick a ball with its own ability, set the arrow and watch it fight. 40 balls to collect.">
+<meta name="theme-color" content="#5fb7d9">
+<link rel="canonical" href="https://bonkballsgame.com/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bonkballs">
+<meta property="og:description" content="Pick a ball. Aim. Bonk. Free in your browser.">
+<meta property="og:url" content="https://bonkballsgame.com/">
+<meta property="og:image" content="https://bonkballsgame.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/passion-one-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <picture>
+      <source media="(max-aspect-ratio: 1/1)" srcset="img/scene-tall.webp" width="900" height="1600">
+      <img class="scene" src="img/scene.webp" width="2560" height="1440" alt="A toy dragon rams a pink donut, more toy balls fly around them" fetchpriority="high">
+    </picture>
+    <h1><img src="img/logo.webp" width="900" height="577" alt="Bonkballs"><small>40 balls, 40 abilities</small></h1>
+    <div class="say">
+      <h2>Free ball fights in your browser</h2>
+      <p>No download, on PC and phone.</p>
+    </div>
+    <div class="go">
+      <a class="tag" data-link="y8">PLAY FREE ON Y8</a>
+      <a class="join" data-link="crazygames">Play on CrazyGames</a>
+      <p class="join soon" id="soon">Coming soon to CrazyGames</p>
+    </div>
+  </section>
+
+  <section class="look">
+    <figure>
+      <img src="img/match.webp" width="1280" height="720" loading="lazy" alt="A match: the dragon breathes fire while lightning strikes">
+      <figcaption><h2>Five balls, three hearts</h2><p>Each round you send one ball into the box. It bounces off the walls and uses its ability on its own. Lose all three hearts and the match is over.</p></figcaption>
+    </figure>
+    <figure>
+      <img src="img/trail.webp" width="1280" height="720" loading="lazy" alt="The Boss Trail, a cardboard board game with 40 stages">
+      <figcaption><h2>The Boss Trail</h2><p>40 stages on a cardboard board. Eight of them are bosses, and a beaten boss hands over its ball. Two players can also fight on one device.</p></figcaption>
+    </figure>
+  </section>
+
+  <section class="shelf" id="balls">
+    <h2>All 40 balls</h2>
+    <!-- balls -->
+    <div class="kind" style="--rarity:#c6d1da"><h3>common</h3><div class="row">
+      <button class="ball" data-id="ember" data-text="Drops 1 to 4 burning spots. Each one burns for 5."><img src="img/balls/ember.webp" width="92" height="92" loading="lazy" alt=""><span>Ember</span></button>
+      <button class="ball" data-id="storm" data-text="Throws the enemy into the wall for 3 to 11."><img src="img/balls/storm.webp" width="92" height="92" loading="lazy" alt=""><span>Storm</span></button>
+      <button class="ball" data-id="donut" data-text="Puts on icing that blocks the next 1 to 3 hits."><img src="img/balls/donut.webp" width="92" height="92" loading="lazy" alt=""><span>Donut</span></button>
+      <button class="ball" data-id="melon" data-text="Spits 3 to 9 seeds all around. Each one hits for 4."><img src="img/balls/melon.webp" width="92" height="92" loading="lazy" alt=""><span>Watermelon</span></button>
+      <button class="ball" data-id="chili" data-text="Goes twice as fast for 1 to 3.2 seconds and bonks for 10."><img src="img/balls/chili.webp" width="92" height="92" loading="lazy" alt=""><span>Chili</span></button>
+      <button class="ball" data-id="hedgehog" data-text="Spikes out for 1 to 3.7 seconds. Touching them costs 11."><img src="img/balls/hedgehog.webp" width="92" height="92" loading="lazy" alt=""><span>Hedgehog</span></button>
+      <button class="ball" data-id="glove" data-text="Punches at the enemy for 5 to 20."><img src="img/balls/glove.webp" width="92" height="92" loading="lazy" alt=""><span>Boxing Glove</span></button>
+      <button class="ball" data-id="robot" data-text="Repairs itself by 3 to 11, up to 100."><img src="img/balls/robot.webp" width="92" height="92" loading="lazy" alt=""><span>Robot</span></button>
+      <button class="ball" data-id="cactus" data-text="Plants 1 to 3 cacti. The enemy bounces off them and loses 4."><img src="img/balls/cactus.webp" width="92" height="92" loading="lazy" alt=""><span>Cactus</span></button>
+      <button class="ball" data-id="dice" data-text="Rolls 1 to 6 and hits for 2 times the number."><img src="img/balls/dice.webp" width="92" height="92" loading="lazy" alt=""><span>Dice</span></button>
+    </div></div>
+    <div class="kind" style="--rarity:#4fb0f2"><h3>rare</h3><div class="row">
+      <button class="ball" data-id="frost" data-text="Freezes the enemy for 1 to 3 seconds. Hits then count times 3."><img src="img/balls/frost.webp" width="92" height="92" loading="lazy" alt=""><span>Frost</span></button>
+      <button class="ball" data-id="bolt" data-text="Calls down 1 to 5 lightning bolts. Each one hits for 14."><img src="img/balls/bolt.webp" width="92" height="92" loading="lazy" alt=""><span>Lightning</span></button>
+      <button class="ball" data-id="popcorn" data-text="Throws 4 to 9 kernels that pop for 7 each."><img src="img/balls/popcorn.webp" width="92" height="92" loading="lazy" alt=""><span>Popcorn</span></button>
+      <button class="ball" data-id="puffer" data-text="Puffs up to 1.5 to 2.6 times its size and bonks for 10."><img src="img/balls/puffer.webp" width="92" height="92" loading="lazy" alt=""><span>Pufferfish</span></button>
+      <button class="ball" data-id="saw" data-text="Sends a blade around the wall 1 to 3 times. It cuts for 11."><img src="img/balls/saw.webp" width="92" height="92" loading="lazy" alt=""><span>Buzzsaw</span></button>
+      <button class="ball" data-id="rocket" data-text="Fires 1 to 3 homing rockets. Each one hits for 7."><img src="img/balls/rocket.webp" width="92" height="92" loading="lazy" alt=""><span>Rocket</span></button>
+      <button class="ball" data-id="speaker" data-text="Blasts a sound wave for 1 to 5. Every hit echoes once more at a third of its strength."><img src="img/balls/speaker.webp" width="92" height="92" loading="lazy" alt=""><span>Speaker</span></button>
+      <button class="ball" data-id="spider" data-text="Spins 1 to 4 webs. The enemy gets stuck in them for 1 second and loses 6."><img src="img/balls/spider.webp" width="92" height="92" loading="lazy" alt=""><span>Spider</span></button>
+      <button class="ball" data-id="banana" data-text="Throws a banana that comes back. It hits for 6 to 13 on each way."><img src="img/balls/banana.webp" width="92" height="92" loading="lazy" alt=""><span>Banana</span></button>
+    </div></div>
+    <div class="kind" style="--rarity:#ea74d4"><h3>epic</h3><div class="row">
+      <button class="ball" data-id="gum" data-text="Glues the enemy down, then the bubble bursts for 4 to 11."><img src="img/balls/gum.webp" width="92" height="92" loading="lazy" alt=""><span>Bubblegum</span></button>
+      <button class="ball" data-id="kraken" data-text="Ink for 5 damage. It blocks the enemy ability for 2 to 4 seconds."><img src="img/balls/kraken.webp" width="92" height="92" loading="lazy" alt=""><span>Octopus</span></button>
+      <button class="ball" data-id="ghost" data-text="Can't be hurt for 1 to 2.4 seconds and flies through the enemy for 8."><img src="img/balls/ghost.webp" width="92" height="92" loading="lazy" alt=""><span>Ghost</span></button>
+      <button class="ball" data-id="magnet" data-text="Pulls the enemy close, then throws it into the wall for 4 to 11."><img src="img/balls/magnet.webp" width="92" height="92" loading="lazy" alt=""><span>Magnet</span></button>
+      <button class="ball" data-id="vampire" data-text="For 1.3 to 3.4 seconds its bonks cost 7, and it drinks that life."><img src="img/balls/vampire.webp" width="92" height="92" loading="lazy" alt=""><span>Vampire</span></button>
+      <button class="ball" data-id="anvil" data-text="An anvil follows the enemy from above and drops for 6 to 18."><img src="img/balls/anvil.webp" width="92" height="92" loading="lazy" alt=""><span>Anvil</span></button>
+      <button class="ball" data-id="toadstool" data-text="Poisons the enemy for 0.8 to 2.5 seconds. It loses 4 life per second."><img src="img/balls/toadstool.webp" width="92" height="92" loading="lazy" alt=""><span>Toadstool</span></button>
+    </div></div>
+    <div class="kind" style="--rarity:#ffc21a"><h3>legendary</h3><div class="row">
+      <button class="ball" data-id="hole" data-text="Opens for 1 to 4 seconds and pulls the enemy in. The middle costs 6 per second."><img src="img/balls/hole.webp" width="92" height="92" loading="lazy" alt=""><span>Black Hole</span></button>
+      <button class="ball" data-id="dragon" data-text="Breathes fire at the enemy for 5 to 16."><img src="img/balls/dragon.webp" width="92" height="92" loading="lazy" alt=""><span>Dragon</span></button>
+      <button class="ball" data-id="ufo" data-text="Steals 2 to 6 life from the enemy and keeps it, up to 100."><img src="img/balls/ufo.webp" width="92" height="92" loading="lazy" alt=""><span>UFO</span></button>
+      <button class="ball" data-id="hacker" data-text="Every 3.2 to 5.2 seconds it hacks the ability of a random ball, always a different one."><img src="img/balls/hacker.webp" width="92" height="92" loading="lazy" alt=""><span>Hacker</span></button>
+      <button class="ball" data-id="phoenix" data-text="Soon after the start it is ready: once its life runs out, it rises again with 55 to 95."><img src="img/balls/phoenix.webp" width="92" height="92" loading="lazy" alt=""><span>Phoenix</span></button>
+      <button class="ball" data-id="planet" data-text="Gets 1 to 4 moons that circle around it. Each one hits for 4 and breaks."><img src="img/balls/planet.webp" width="92" height="92" loading="lazy" alt=""><span>Planet</span></button>
+    </div></div>
+    <div class="kind" style="--rarity:#a98bff"><h3>boss</h3><div class="row">
+      <button class="ball" data-id="bowling" data-text="Rolls at the enemy at full speed. The next bonk costs 7 to 17."><img src="img/balls/bowling.webp" width="92" height="92" loading="lazy" alt=""><span>Bowling Ball</span></button>
+      <button class="ball" data-id="yoyo" data-text="Swings around on its string for 1.5 to 3.5 seconds and hits for 7 each time."><img src="img/balls/yoyo.webp" width="92" height="92" loading="lazy" alt=""><span>Yo-Yo</span></button>
+      <button class="ball" data-id="hive" data-text="Lets out 1 to 3 bees that chase the enemy. Each one stings for 4."><img src="img/balls/hive.webp" width="92" height="92" loading="lazy" alt=""><span>Beehive</span></button>
+      <button class="ball" data-id="disco" data-text="Turns 2 to 4 rays of light around itself. Each touch costs 4."><img src="img/balls/disco.webp" width="92" height="92" loading="lazy" alt=""><span>Disco Ball</span></button>
+      <button class="ball" data-id="ninja" data-text="Vanishes, shows up behind the enemy and strikes for 3 to 12."><img src="img/balls/ninja.webp" width="92" height="92" loading="lazy" alt=""><span>Ninja</span></button>
+      <button class="ball" data-id="clock" data-text="Turns back time and gets back all the life it lost in the last 1.5 to 4.5 seconds."><img src="img/balls/clock.webp" width="92" height="92" loading="lazy" alt=""><span>Alarm Clock</span></button>
+      <button class="ball" data-id="bomb" data-text="Lights its fuse. Then everything close to it blows up for 9 to 26."><img src="img/balls/bomb.webp" width="92" height="92" loading="lazy" alt=""><span>Time Bomb</span></button>
+      <button class="ball" data-id="king" data-text="Calls 1 to 4 guards that run around and hit the enemy for 4."><img src="img/balls/king.webp" width="92" height="92" loading="lazy" alt=""><span>King</span></button>
+    </div></div>
+    <!-- /balls -->
+    <div class="counter" aria-live="polite"><img id="seenIcon" width="72" height="72" alt=""><div><h3 id="seenName"></h3><p id="seenText"></p></div></div>
+  </section>
+</main>
+<footer><a href="imprint.html">Imprint</a><a href="privacy.html">Privacy</a></footer>
+</body>
+</html>
