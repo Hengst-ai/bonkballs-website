@@ -1,7 +1,6 @@
 // Put your links between the quotes. A button without a link stays hidden.
 const LINKS = {
   crazygames: '',
-  y8: 'https://www.y8.com/games/bonkballs',
 };
 
 for (const a of document.querySelectorAll('[data-link]')) {
